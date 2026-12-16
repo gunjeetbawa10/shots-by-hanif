@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0e0c0a;
+    color: #f5efe6;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #0e0c0a;
+    color: #f5efe6;
+  }
+}
+
+.font-serif {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-sans {
+  font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+}
